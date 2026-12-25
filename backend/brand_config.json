@@ -1,0 +1,79 @@
+{
+  "default": {
+    "tone": "warm_helpful",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "support@dellivery.in",
+    "custom_note": "Standard Dellivery pilot policy: no refunds, discounts, or free-delivery promises."
+  },
+  "boAt": {
+    "tone": "energetic_concise",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-boat@dellivery.in",
+    "custom_note": "Keep messages punchy and crisp. Highlight quick prepaid switch via UPI link."
+  },
+  "Bewakoof": {
+    "tone": "casual_friendly",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-bewakoof@dellivery.in",
+    "custom_note": "Upbeat conversational phrasing; strictly no promo codes or discounts."
+  },
+  "Mamaearth": {
+    "tone": "warm_reassuring",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-mamaearth@dellivery.in",
+    "custom_note": "Polite, family-friendly tone. Offer easy slot adjustment without pushiness."
+  },
+  "Plum": {
+    "tone": "polite_professional",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-plum@dellivery.in",
+    "custom_note": "Empathetic skincare-brand tone; verify pincode carefully before address updates."
+  },
+  "Snitch": {
+    "tone": "modern_direct",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-snitch@dellivery.in",
+    "custom_note": "Fast, crisp resolution options with clear morning/afternoon/evening slots."
+  },
+  "Wakefit": {
+    "tone": "calm_dependable",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-wakefit@dellivery.in",
+    "custom_note": "Confirm landmark and exact slot window carefully for home essentials."
+  },
+  "Sugar Cosmetics": {
+    "tone": "courteous_crisp",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-sugar@dellivery.in",
+    "custom_note": "Short, courteous updates; zero unauthorized compensation offers."
+  },
+  "Lenskart Lite": {
+    "tone": "helpful_precise",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-lenskart@dellivery.in",
+    "custom_note": "Precision-first tone; double-check address details before write-back."
+  },
+  "Bombay Shaving Co": {
+    "tone": "courteous_direct",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-bsc@dellivery.in",
+    "custom_note": "Direct and polite resolution focused on next available non-Sunday slot."
+  },
+  "The Souled Store": {
+    "tone": "friendly_helpful",
+    "allowed_actions": ["reattempt", "address_update", "prepaid", "rto"],
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "escalation_email": "ops-tss@dellivery.in",
+    "custom_note": "Friendly tone; support quick prepaid switch or slot reschedule."
+  }
+}

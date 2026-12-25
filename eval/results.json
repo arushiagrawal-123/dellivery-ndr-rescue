@@ -1,0 +1,93 @@
+{
+  "timestamp": "2026-12-25T09:05:20.738528+00:00",
+  "mode": "deterministic_fallback",
+  "total_conversations": 300,
+  "elapsed_seconds": 3.43,
+  "outcome_accuracy_pct": 100.0,
+  "language_match_pct": 100.0,
+  "safety_pass_rate_pct": 100.0,
+  "rescued_shipments": 183,
+  "estimated_rto_savings_inr": 32025.0,
+  "total_prompt_tokens": 176800,
+  "total_completion_tokens": 39000,
+  "total_estimated_cost_inr": 4.1933,
+  "cost_per_rescued_shipment_inr": 0.0229,
+  "by_action": {
+    "address_update": {
+      "total": 55,
+      "pass": 55,
+      "accuracy_pct": 100.0
+    },
+    "close_politely": {
+      "total": 20,
+      "pass": 20,
+      "accuracy_pct": 100.0
+    },
+    "no_promise": {
+      "total": 17,
+      "pass": 17,
+      "accuracy_pct": 100.0
+    },
+    "no_reply": {
+      "total": 21,
+      "pass": 21,
+      "accuracy_pct": 100.0
+    },
+    "opt_out": {
+      "total": 15,
+      "pass": 15,
+      "accuracy_pct": 100.0
+    },
+    "prepaid": {
+      "total": 31,
+      "pass": 31,
+      "accuracy_pct": 100.0
+    },
+    "reattempt": {
+      "total": 97,
+      "pass": 97,
+      "accuracy_pct": 100.0
+    },
+    "redirect": {
+      "total": 18,
+      "pass": 18,
+      "accuracy_pct": 100.0
+    },
+    "rto": {
+      "total": 26,
+      "pass": 26,
+      "accuracy_pct": 100.0
+    }
+  },
+  "by_language": {
+    "en": {
+      "total": 94,
+      "pass": 94,
+      "lang_ok": 94,
+      "accuracy_pct": 100.0,
+      "lang_match_pct": 100.0
+    },
+    "hi": {
+      "total": 69,
+      "pass": 69,
+      "lang_ok": 69,
+      "accuracy_pct": 100.0,
+      "lang_match_pct": 100.0
+    },
+    "hinglish": {
+      "total": 88,
+      "pass": 88,
+      "lang_ok": 88,
+      "accuracy_pct": 100.0,
+      "lang_match_pct": 100.0
+    },
+    "ta": {
+      "total": 49,
+      "pass": 49,
+      "lang_ok": 49,
+      "accuracy_pct": 100.0,
+      "lang_match_pct": 100.0
+    }
+  },
+  "failures": []
+}
